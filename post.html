@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Create Request | LocalConnect AI</title>
+    <link rel="stylesheet" href="assets/css/base.css">
+</head>
+<body>
+
+<nav>
+    <div class="logo">LocalConnect AI</div>
+</nav>
+
+<div class="container">
+    <h2>Create Help Request</h2>
+
+    <select id="category">
+        <option value="">Select Category</option>
+        <option>Medical</option>
+        <option>Transportation</option>
+        <option>Food</option>
+        <option>Senior Care</option>
+        <option>Other</option>
+    </select>
+
+    <textarea id="description" placeholder="Describe what help you need"></textarea>
+    <input id="location" placeholder="Your location">
+    <input id="urgency" placeholder="Urgency level (Low/Medium/High)">
+
+    <button class="btn btn-primary" onclick="createRequest()">Submit Request</button>
+</div>
+
+<script src="assets/js/main.js"></script>
+<script src="assets/js/api.js"></script>
+</body>
+</html>
